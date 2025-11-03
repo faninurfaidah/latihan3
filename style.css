@@ -1,0 +1,31 @@
+.body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 360spx;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid rgb(224, 224, 224); 
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    padding: 20px 20px;
+}
+.icon{
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: flex;
+}
+.span{
+    font-size: 20px;
+}
+.p{
+    font-size: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.hgi-user-account{
+    color: blue;
+}
